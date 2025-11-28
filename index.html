@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Skyreach Solutions | BigBasket Rider Hiring</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Join as a BigBasket delivery rider with Skyreach Solutions. Pick up orders from BigBasket hubs or partner locations. Flexible shifts, transparent payouts, and easy onboarding in major cities like Delhi, Noida, Gurgaon, Mumbai, Bangalore, Hyderabad, Kolkata and more." />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e3e3e3;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #0c7a3e;
+    }
+
+    .logo span {
+      color: #ee2e24;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover {
+      border-color: #0c7a3e;
+    }
+
+    .btn-primary {
+      background: #0c7a3e;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 4px;
+      display: inline-block;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: #09552c;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #0c7a3e;
+      color: #0c7a3e;
+      padding: 9px 18px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      background: #e9f5ee;
+    }
+
+    /* Hero Section */
+    #hero {
+      background: linear-gradient(135deg, #0c7a3e 0%, #28a745 45%, #f5f7fb 45%, #f5f7fb 100%);
+      padding: 50px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: 2rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: #f5f7fb;
+      margin-bottom: 16px;
+      max-width: 480px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #f5f7fb;
+      color: #0c7a3e;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    .hero-point {
+      background: rgba(255,255,255,0.95);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 0.85rem;
+      color: #222;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+      margin-bottom: 8px;
+    }
+
+    .hero-note {
+      font-size: 0.75rem;
+      color: #f5f7fb;
+      opacity: 0.9;
+    }
+
+    .hero-card {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .hero-card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: #222;
+    }
+
+    .hero-card p {
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-card ul {
+      font-size: 0.82rem;
+      margin-left: 16px;
+      margin-bottom: 10px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #f5f7fb;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      margin: 0 5px 5px 0;
+    }
+
+    section {
+      padding: 40px 0;
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+      color: #222;
+    }
+
+    section p {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      font-size: 0.9rem;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #0c7a3e;
+    }
+
+    .card ul {
+      margin-left: 18px;
+      font-size: 0.85rem;
+    }
+
+    .pill {
+      display: inline-block;
+      background: #e9f5ee;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      margin: 0 5px 5px 0;
+      color: #0c7a3e;
+      font-weight: 600;
+    }
+
+    .steps {
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      padding-left: 40px;
+      margin-bottom: 16px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #0c7a3e;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .muted {
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    /* FAQ */
+    .faq-item {
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+
+    .faq-item h3 {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .faq-item p {
+      font-size: 0.85rem;
+      margin-bottom: 0;
+    }
+
+    /* Form */
+    form {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      display: grid;
+      gap: 10px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+      display: block;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 0.9rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 60px;
+    }
+
+    footer {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 20px 0;
+      margin-top: 20px;
+      font-size: 0.8rem;
+    }
+
+    footer a {
+      color: #9ae6b4;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 850px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        font-size: 1.6rem;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none; /* simple mobile handling */
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="logo">
+          Skyreach <span>Solutions</span>
+        </div>
+        <nav class="nav-links">
+          <a href="#why">Why Join</a>
+          <a href="#details">Job Details</a>
+          <a href="#earnings">Earnings</a>
+          <a href="#locations">Locations</a>
+          <a href="#apply">Apply Now</a>
+        </nav>
+        <!-- Replace # with real link if needed -->
+        <a href="#apply" class="btn-primary">Apply Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          Hiring Riders for BigBasket – Through Skyreach Solutions
+        </div>
+        <h1 class="hero-title">
+          Become a BigBasket Delivery Rider
+        </h1>
+        <p class="hero-subtitle">
+          Start earning with flexible working hours, easy onboarding and clear payouts.
+          Join as a delivery rider with BigBasket partners via Skyreach Solutions.
+        </p>
+
+        <div class="hero-points">
+          <div class="hero-point">✅ Full-time & part-time shifts available</div>
+          <div class="hero-point">✅ No joining or registration fee</div>
+          <div class="hero-point">✅ Salary around ₹28,000/month</div>
+          <div class="hero-point">✅ Work in your local city & area</div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#apply" class="btn-primary">Apply as Rider</a>
+
+          <!-- WhatsApp number already set -->
+          <a href="https://wa.me/919721700695" class="btn-outline">
+            Apply via WhatsApp
+          </a>
+        </div>
+        <p class="hero-note">
+          *Actual earnings depend on city, number of hours worked, and total deliveries.
+        </p>
+      </div>
+
+      <div>
+        <div class="hero-card">
+          <h3>Now hiring in multiple cities</h3>
+          <p>We are onboarding riders for BigBasket in major Indian cities:</p>
+          <div>
+            <span class="tag">Noida</span>
+            <span class="tag">Delhi</span>
+            <span class="tag">Gurgaon</span>
+            <span class="tag">Mumbai</span>
+            <span class="tag">Hyderabad</span>
+            <span class="tag">Kolkata</span>
+            <span class="tag">Bangalore</span>
+            <span class="tag">Kanpur</span>
+            <span class="tag">Lucknow</span>
+            <span class="tag">Allahabad</span>
+            <span class="tag">Varanasi</span>
+          </div>
+
+          <hr style="margin: 12px 0; border: none; border-top: 1px solid #eee;" />
+
+          <h3>Basic Rider Requirements</h3>
+          <ul>
+            <li>Own 2-wheeler (bike/scooty or Cycle)</li>
+            <li>Android smartphone with internet</li>
+            <li>Aadhaar card & PAN card</li>
+            <li>Age 18 years or above</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY JOIN -->
+  <section id="why">
+    <div class="container">
+      <h2>Why Join as a BigBasket Rider with Skyreach Solutions?</h2>
+      <p>
+        Skyreach Solutions helps you join as a delivery rider for BigBasket in a smooth and simple way.
+        Our team supports you during onboarding and even after you start working.
+      </p>
+
+      <div class="grid-3" style="margin-top: 18px;">
+        <div class="card">
+          <h3>Easy Digital Onboarding</h3>
+          <p>
+            Share your basic details and documents. Our team guides you step-by-step till you start your first delivery.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Flexible Working Hours</h3>
+          <p>
+            Choose your shift – morning, evening or full-day. Good option for both full-time and part-time earners.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Clear & Transparent Payouts</h3>
+          <p>
+            Payouts are shared as per BigBasket policies with full clarity on how your earnings are calculated.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top: 16px;">
+        <div class="card">
+          <h3>Supportive Team</h3>
+          <p>
+            Doubts during onboarding or facing any issue later? Our support team is here to help you.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Work Near Your Area</h3>
+          <p>
+            You can work in areas close to your home, depending on slot availability and city.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Trusted Brand</h3>
+          <p>
+            Deliver groceries for BigBasket – one of India’s leading online platforms.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOB DETAILS -->
+  <section id="details">
+    <div class="container">
+      <h2>Job Role & Basic Requirements</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Rider Job Role</h3>
+          <ul>
+            <li>Pick up orders from BigBasket hubs or partner locations.</li>
+            <li>Deliver orders safely to customer homes.</li>
+            <li>Use the mobile app to accept and complete deliveries.</li>
+            <li>Follow basic traffic rules and safety guidelines.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Who Can Apply?</h3>
+          <ul>
+            <li>Age 18 years and above.</li>
+            <li>Own 2-wheeler (bike/scooter or Cycle) in good condition.</li>
+            <li>Android smartphone with good internet.</li>
+            <li>Aadhaar Card & PAN Card.</li>
+            <li>Bank account or UPI ID for payouts.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="container">
+      <h2>How the Joining Process Works</h2>
+      <div class="grid-2">
+        <div>
+          <div class="steps">
+            <div class="step">
+              <h3>Submit Your Details</h3>
+              <p>Fill the form below or contact us on WhatsApp with your name, city and basic information.</p>
+            </div>
+            <div class="step">
+              <h3>Document Verification</h3>
+              <p>Our team checks your documents and confirms your eligibility as per BigBasket rider requirements.</p>
+            </div>
+            <div class="step">
+              <h3>Training & App Setup</h3>
+              <p>We help you with BigBasket app setup and give you basic training on how to use it for deliveries.</p>
+            </div>
+            <div class="step">
+              <h3>Start Deliveries & Earn</h3>
+              <p>Once everything is approved, you can start taking orders and earning money.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Documents Checklist</h3>
+          <ul>
+            <li>Aadhaar Card (mandatory)</li>
+            <li>PAN Card</li>         
+            <li>Bank passbook or cancelled cheque (or UPI ID as per policy)</li>
+         
+          </ul>
+          <p class="muted" style="margin-top: 10px;">
+            The exact process and documents may vary slightly by city as per BigBasket and partner policies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EARNINGS -->
+  <section id="earnings">
+    <div class="container">
+      <h2>Earnings & Benefits</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Expected Earnings</h3>
+          <p>
+            As a BigBasket delivery rider, you can expect to earn around:
+          </p>
+          <p><strong>₹28,000 per month*</strong> on average.</p>
+          <p class="muted">
+            *This is an approximate value. Actual earnings depend on:
+          </p>
+          <ul>
+            <li>City of work (Delhi, Mumbai, Bangalore, etc.)</li>
+            <li>Number of hours you work daily</li>
+            <li>Number of deliveries you complete</li>
+            <li>Incentives and peak hour bonuses (if applicable)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Benefits for Riders</h3>
+          <ul>
+            <li>Flexible shifts – good for both students and full-time earners.</li>
+            <li>No joining fee through Skyreach Solutions.</li>
+            <li>Transparent payout structure.</li>
+            <li>Chance to earn more with incentives and extra hours.</li>
+            <li>Guidance and support from our onboarding team.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section id="locations">
+    <div class="container">
+      <h2>Cities Where We Are Hiring Riders</h2>
+      <p>
+        Skyreach Solutions is onboarding BigBasket riders in the following cities:
+      </p>
+
+      <div style="margin-top: 10px;">
+        <span class="pill">Noida</span>
+        <span class="pill">Delhi</span>
+        <span class="pill">Gurgaon</span>
+        <span class="pill">Mumbai</span>
+        <span class="pill">Hyderabad</span>
+        <span class="pill">Kolkata</span>
+        <span class="pill">Bangalore</span>
+        <span class="pill">Kanpur</span>
+        <span class="pill">Lucknow</span>
+        <span class="pill">Allahabad</span>
+        <span class="pill">Varanasi</span>
+      </div>
+
+      <p style="margin-top: 12px;" class="muted">
+        City and area level openings are subject to availability. Our team will confirm active hiring status for your area when you apply.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>Is there any joining or registration fee?</h3>
+        <p>No, there is <strong>no joining fee</strong> when you apply through Skyreach Solutions for BigBasket rider roles.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Do I need my own bike or scooty?</h3>
+        <p>Yes, you must have your own two-wheeler with valid documents to work as a rider.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I work part-time?</h3>
+        <p>Yes, in many cities, part-time shifts are available. You can choose shift timings as per slot availability.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How and when will I get paid?</h3>
+        <p>You will be paid as per BigBasket and partner payout cycles, usually directly to your bank or UPI, with full clarity on your earnings.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>I don’t have a PAN card yet. Can I still apply?</h3>
+        <p>You can submit your basic details now. However, PAN card is usually required to complete your onboarding and payouts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY FORM WITH GOOGLE FORM EMBED -->
+  <section id="apply">
+    <div class="container">
+      <h2>Apply Now – Start Your Rider Journey</h2>
+      <p>
+        Fill the form below and our team from Skyreach Solutions will contact you regarding the BigBasket rider onboarding process.
+      </p>
+
+      <div class="grid-2" style="margin-top: 18px;">
+
+        <!-- GOOGLE FORM EMBED -->
+        <iframe 
+          src="https://docs.google.com/forms/d/e/1FAIpQLSd0M_6FKMceLzY8WIz-nGuYbt9_CguPSBx1zBNv3-8Rdla7Pw/viewform?embedded=true" 
+          width="100%" 
+          height="1050" 
+          frameborder="0" 
+          marginheight="0" 
+          marginwidth="0">
+          Loading…
+        </iframe>
+
+        <div>
+          <div class="card">
+            <h3>Apply on WhatsApp</h3>
+            <p>
+              Prefer WhatsApp? Send us your details in this format:
+            </p>
+            <ul>
+              <li>Name:</li>
+              <li>City:</li>
+              <li>Have a bike or a Cycle? (Yes/No):</li>
+              <li>Preferred work: Full-time/Part-time:</li>
+            </ul>
+            <p style="margin-top: 8px;">
+              Click the button below to open WhatsApp:
+            </p>
+            <a href="https://wa.me/919721700695" class="btn-outline" style="margin-top: 8px; display: inline-block;">
+              Chat on WhatsApp
+            </a>
+            <p class="muted" style="margin-top: 10px;">
+              Skyreach Solutions is an onboarding partner helping riders join delivery roles for BigBasket and other brands. Final selection is subject to company requirements and policies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>Skyreach Solutions</strong><br />
+        Rider Hiring & Onboarding Partner<br />
+        <span class="muted">
+          We help candidates join as delivery riders for trusted brands like BigBasket, based on active openings in their city.
+        </span>
+      </div>
+      <div>
+        <div><strong>Contact</strong></div>
+        <div>Phone: +91-9721700695</div>
+        <div>Email: skyreachsolutions12@gmail.com</div>
+        <div style="margin-top: 6px;">
+          Follow us on:
+          <a href="https://www.instagram.com/skyreach_solutions/" target="_blank">Instagram</a> ·
+          <a href="https://www.facebook.com/61584302732401/" target="_blank">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="margin-top: 10px;">
+      © 2025 Skyreach Solutions. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
